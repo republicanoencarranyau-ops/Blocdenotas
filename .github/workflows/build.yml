@@ -31,8 +31,8 @@ jobs:
         with:
           gradle-version: "8.9"
 
-      - name: Construir APK
-        run: gradle assembleDebug
+      - name: Construir APK con diagnóstico
+        run: gradle assembleDebug --stacktrace --info
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
